@@ -1,0 +1,34 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA seeds
+
+NOTE: Reading from fileref ./input/seeds_dataset.txt (./input/seeds_dataset.txt)
+
+NOTE: Read 30 rows from ./input/seeds_dataset.txt.
+NOTE: Wrote seeds (30 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Basic descriptives for LENGTH.
+NOTE: PROC UNIVARIATE
+NOTE: Option TITLE changed to Basic descriptives for LENGTH by VARIETY.
+NOTE: PROC UNIVARIATE
+NOTE: Option TITLE changed to Correlation analysis for area, compactness, and length.
+NOTE: PROC CORR data=seeds
+
+NOTE: ODS plot written: corr_heatmap.spec.json
+NOTE: PROC CORR ODS Graphics generated.
+NOTE: Option TITLE changed to Correlation analysis by variety.
+NOTE: PROC SORT data=seeds
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 30 rows from seeds.
+NOTE: Wrote seeds (30 rows, 8 columns).
+NOTE: NOEQUALS option acknowledged. Note: Jenner uses stable sort, so original order of ties is always preserved.
+NOTE: PROC SORT statement used.
+NOTE: PROC CORR data=seeds
+
+NOTE: ODS plot written: corr_heatmap.spec.json
+NOTE: PROC CORR ODS Graphics generated.

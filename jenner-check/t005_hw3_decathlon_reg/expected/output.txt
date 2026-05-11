@@ -1,0 +1,42 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: run1500                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1       554.77673    554.77673    202.68    <.0001
+Error                  18        49.26935      2.73719                    
+Corrected Total        19       604.04608                                 
+
+Root MSE           1.65444    R-Square            0.9184
+Dependent Mean     274.64400    Adj R-Sq            0.9139
+Coeff Var          0.60240
+
+                       Parameter Estimates                        
+
+Variable         DF   Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  ---------  --------------  --------  --------
+Intercept         1  112.20871        11.41567      9.83    <.0001
+run100            1   14.28191         1.00318     14.24    <.0001
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: run1500                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1       486.93029    486.93029     74.84    <.0001
+Error                  18       117.11579      6.50643                    
+Corrected Total        19       604.04608                                 
+
+Root MSE           2.55077    R-Square            0.8061
+Dependent Mean     274.64400    Adj R-Sq            0.7953
+Coeff Var          0.92876
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1  96.34148        20.61872      4.67    0.0002
+run400            1   3.53564         0.40870      8.65    <.0001
+

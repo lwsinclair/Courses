@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_hw3_cirrhosis_reg",
+  "source_file": "STAT 448: Advanced Data Analysis Using SAS/HW3/Ishita Singh HW3.sas",
+  "source_blob_sha": "see-git",
+  "source_commit": "48f7da34b05a0def0c86061d4e0ad61f36cbc9a3",
+  "tier": "real_data_inline",
+  "notes": "Exercise 2 from HW3 — log(cirrhosis) regression on alcohol consumption with Cook's distance outlier detection (France) and re-fit after removal. Uses inline DATALINES, no substitution needed. Reproduces the textbook example from A Handbook of Statistical Analyses Using SAS."
+}

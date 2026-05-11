@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_hw2_skincare_chisq",
+  "source_file": "STAT 448: Advanced Data Analysis Using SAS/HW2/Ishita Singh HW2.sas",
+  "source_blob_sha": "901b0fdb0609344a5338381d440dac72fe376ff6",
+  "source_commit": "48f7da34b05a0def0c86061d4e0ad61f36cbc9a3",
+  "tier": "real_data_inline",
+  "notes": "Exercise 1 from HW2 — skincare serum vs outcome contingency table with chi-square, riskdiff, CMH. Uses inline DATALINES data, no substitution needed."
+}

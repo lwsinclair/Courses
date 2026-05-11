@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_hw2_cars_anova",
+  "source_file": "STAT 448: Advanced Data Analysis Using SAS/HW2/Ishita Singh HW2.sas",
+  "source_blob_sha": "see-git",
+  "source_commit": "48f7da34b05a0def0c86061d4e0ad61f36cbc9a3",
+  "tier": "real_data_sample",
+  "notes": "Exercise 3 from HW2 — one-way ANOVA of mpg by origin with Fisher LSD and Tukey HSD pairwise comparisons. Original path /home/u64311722/auto-mpg.txt rewritten to ./input/auto-mpg.txt with 60 representative rows from the UCI auto-mpg dataset (US, Japan, Europe origin)."
+}

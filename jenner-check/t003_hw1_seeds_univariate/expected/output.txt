@@ -1,0 +1,340 @@
+                         Basic descriptives for LENGTH                          
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  LENGTH
+
+                                                        Moments
+
+N                                 30    Sum Weights                       30
+Mean                        5.720500    Sum Observations          171.615000
+Std Deviation               0.479432    Variance                    0.229855
+Skewness                    0.474630    Kurtosis                   -1.033089
+Uncorrected SS            988.389397    Corrected SS                6.665790
+Coeff Variation             8.380941    Std Error Mean              0.087532
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      5.720500  Std Deviation  0.479432
+Median    5.558500  Variance       0.229855
+Mode      5.324000  Range          1.618000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      5.057000
+1%          5.057000
+5%          5.067450
+10%         5.123900
+25% Q1      5.343500
+50% Median  5.558500
+75% Q3      6.144250
+90%         6.363500
+95%         6.648050
+99%         6.675000
+100% Max    6.675000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     5.057000  Value     6.317000
+Value     5.076000  Value     6.341000
+Value     5.108000  Value     6.366000
+Value     5.267000  Value     6.626000
+Value     5.291000  Value     6.675000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         65.353344653         0
+Sign                       15  0.000000002
+Signed Rank               465  0.000001737
+
+                    Basic descriptives for LENGTH by VARIETY                    
+
+                        VARIETY=Canadian
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  LENGTH
+
+                                                        Moments
+
+N                                  9    Sum Weights                        9
+Mean                        5.269667    Sum Observations           47.427000
+Std Deviation               0.148099    Variance                    0.021933
+Skewness                   -0.653608    Kurtosis                   -1.741358
+Uncorrected SS            250.099947    Corrected SS                0.175466
+Coeff Variation             2.810401    Std Error Mean              0.049366
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      5.269667  Std Deviation  0.148099
+Median    5.350000  Variance       0.021933
+Mode      5.057000  Range          0.338000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      5.057000
+1%          5.057000
+5%          5.057000
+10%         5.057000
+25% Q1      5.092000
+50% Median  5.350000
+75% Q3      5.393000
+90%         5.395000
+95%         5.395000
+99%         5.395000
+100% Max    5.395000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     5.057000  Value     5.350000
+Value     5.076000  Value     5.388000
+Value     5.108000  Value     5.392000
+Value     5.267000  Value     5.394000
+Value     5.350000  Value     5.395000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         106.746318295         0
+Sign                      4.5  0.00390625
+Signed Rank                45  0.007685883
+
+
+                        VARIETY=Kama
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  LENGTH
+
+                                                        Moments
+
+N                                 11    Sum Weights                       11
+Mean                        5.565455    Sum Observations           61.220000
+Std Deviation               0.251433    Variance                    0.063218
+Skewness                    0.761463    Kurtosis                   -0.389026
+Uncorrected SS            341.349312    Corrected SS                0.632185
+Coeff Variation             4.517741    Std Error Mean              0.075810
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      5.565455  Std Deviation  0.251433
+Median    5.554000  Variance       0.063218
+Mode      5.324000  Range          0.762000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      5.291000
+1%          5.291000
+5%          5.291000
+10%         5.297600
+25% Q1      5.324000
+50% Median  5.554000
+75% Q3      5.763000
+90%         6.019200
+95%         6.053000
+99%         6.053000
+100% Max    6.053000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     5.291000  Value     5.563000
+Value     5.324000  Value     5.658000
+Value     5.324000  Value     5.763000
+Value     5.386000  Value     5.884000
+Value     5.420000  Value     6.053000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         73.413339957         0
+Sign                      5.5  0.000976562
+Signed Rank                66  0.003345754
+
+
+                        VARIETY=Rosa
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  LENGTH
+
+                                                        Moments
+
+N                                 10    Sum Weights                       10
+Mean                        6.296800    Sum Observations           62.968000
+Std Deviation               0.221920    Variance                    0.049248
+Skewness                    0.592315    Kurtosis                   -0.469959
+Uncorrected SS            396.940138    Corrected SS                0.443236
+Coeff Variation             3.524327    Std Error Mean              0.070177
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      6.296800  Std Deviation  0.221920
+Median    6.301000  Variance       0.049248
+Mode      6.018000  Range          0.657000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      6.018000
+1%          6.018000
+5%          6.018000
+10%         6.021300
+25% Q1      6.120750
+50% Median  6.301000
+75% Q3      6.431000
+90%         6.670100
+95%         6.675000
+99%         6.675000
+100% Max    6.675000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     6.018000  Value     6.317000
+Value     6.051000  Value     6.341000
+Value     6.144000  Value     6.366000
+Value     6.145000  Value     6.626000
+Value     6.285000  Value     6.675000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         89.727142381         0
+Sign                        5  0.001953125
+Signed Rank                55  0.005062153
+
+             Correlation analysis for area, compactness, and length             
+
+                    The CORR Procedure
+                 3 Variables:    area   compactness   Length
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+area               30  15.39333   3.03300  461.80000  11.18000  20.10000
+compactness        30   0.87479   0.02527   26.24360   0.80810   0.90940
+Length             30   5.72050   0.47943  171.61500   5.05700   6.67500
+   Pearson Correlation Coefficients, N = 30
+          Prob > |r| under H0: Rho=0
+                areacompactness    Length
+--------  --------  --------  --------
+area       1.00000   0.54586   0.94593
+              .       0.0018    <.0001
+compactness   0.54586   1.00000   0.27817
+            0.0018      .       0.1366
+Length     0.94593   0.27817   1.00000
+            <.0001    0.1366      .
+   Spearman Correlation Coefficients, N = 30
+                areacompactness    Length
+--------  --------  --------  --------
+area       1.00000   0.45127   0.90387
+compactness   0.45127   1.00000   0.13885
+Length     0.90387   0.13885   1.00000
+                        Correlation analysis by variety                         
+
+                    The CORR Procedure
+                 3 Variables:    area   compactness   Length
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+area                9  11.87444   0.51827  106.87000  11.18000  12.74000
+compactness         9   0.84623   0.02473    7.61610   0.80810   0.89230
+Length              9   5.26967   0.14810   47.42700   5.05700   5.39500
+   Pearson Correlation Coefficients, N = 9
+          Prob > |r| under H0: Rho=0
+                areacompactness    Length
+--------  --------  --------  --------
+area       1.00000   0.38522   0.06575
+              .       0.3059    0.8665
+compactness   0.38522   1.00000  -0.72916
+            0.3059      .       0.0258
+Length     0.06575  -0.72916   1.00000
+            0.8665    0.0258      .
+   Spearman Correlation Coefficients, N = 9
+                areacompactness    Length
+--------  --------  --------  --------
+area       1.00000   0.28333   0.20000
+compactness   0.28333   1.00000  -0.70000
+Length     0.20000  -0.70000   1.00000
+                    The CORR Procedure
+                 3 Variables:    area   compactness   Length
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+area               11  14.95455   1.02749  164.50000  13.84000  16.63000
+compactness        11   0.88912   0.01124    9.78030   0.87100   0.90500
+Length             11   5.56545   0.25143   61.22000   5.29100   6.05300
+   Pearson Correlation Coefficients, N = 11
+          Prob > |r| under H0: Rho=0
+                areacompactness    Length
+--------  --------  --------  --------
+area       1.00000  -0.35731   0.93215
+              .       0.2807    <.0001
+compactness  -0.35731   1.00000  -0.64846
+            0.2807      .       0.0309
+Length     0.93215  -0.64846   1.00000
+            <.0001    0.0309      .
+   Spearman Correlation Coefficients, N = 11
+                areacompactness    Length
+--------  --------  --------  --------
+area       1.00000  -0.52511   0.90868
+compactness  -0.52511   1.00000  -0.71689
+Length     0.90868  -0.71689   1.00000
+                    The CORR Procedure
+                 3 Variables:    area   compactness   Length
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+area               10  19.04300   0.90101  190.43000  17.36000  20.10000
+compactness        10   0.88472   0.01406    8.84720   0.86980   0.90940
+Length             10   6.29680   0.22192   62.96800   6.01800   6.67500
+   Pearson Correlation Coefficients, N = 10
+          Prob > |r| under H0: Rho=0
+                areacompactness    Length
+--------  --------  --------  --------
+area       1.00000   0.15287   0.76777
+              .       0.6733    0.0095
+compactness   0.15287   1.00000  -0.39994
+            0.6733      .       0.2522
+Length     0.76777  -0.39994   1.00000
+            0.0095    0.2522      .
+   Spearman Correlation Coefficients, N = 10
+                areacompactness    Length
+--------  --------  --------  --------
+area       1.00000  -0.11515   0.80606
+compactness  -0.11515   1.00000  -0.45455
+Length     0.80606  -0.45455   1.00000

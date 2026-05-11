@@ -1,0 +1,76 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: logcir                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         7.00437      7.00437     36.53    <.0001
+Error                  13         2.49293      0.19176                    
+Corrected Total        14         9.49729                                 
+
+Root MSE           0.43791    R-Square            0.7375
+Dependent Mean       2.11062    Adj R-Sq            0.7173
+Coeff Var         20.74780
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   0.96807         0.22028      4.39    0.0007
+alcohol           1   0.12771         0.02113      6.04    <.0001
+
+
+PROC PRINT: diagnostics
+-------------------------------------------------------------------------------
+
+                                    Obs      COUNTRY  ALCOHOL        LOGCIR        CD
+                                  -----  -----------  -------  ------------  --------
+                                      1  France          24.7    3.83081295  1.130821
+                                      2  Italy           15.2   3.161246712  0.036818
+                                      3  W.Germany       12.3  3.1654750481  0.115508
+                                      4  Austria         10.9  1.9459101491  0.039539
+                                      5  Belgium         10.8  2.5095992624  0.005988
+                                      6  USA              9.9  2.6532419646  0.036633
+                                      7  Canada           8.3  2.0014800002  0.000143
+                                      8  E&W              7.2  1.0986122887  0.139556
+                                      9  Sweden           6.6   1.974081026   0.00651
+                                     10  Japan            5.8  2.3608540011  0.120048
+                                     11  Netherlands      5.7  1.3083328197  0.043276
+                                     12  Ireland          5.6  1.2237754316  0.062019
+                                     13  Norway           4.2  1.4586150227  0.000841
+                                     14  Finland          3.9  1.2809338455  0.014746
+                                     15  Israel           3.1  1.6863989536  0.054395
+
+-------------------------------------------------------------------------------
+
+
+PROC PRINT: diagnostics
+-------------------------------------------------------------------------------
+
+                                       Obs  COUNTRY  ALCOHOL      LOGCIR        CD
+                                     -----  -------  -------  ----------  --------
+                                         1  France      24.7  3.83081295  1.130821
+
+-------------------------------------------------------------------------------
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: logcir                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         4.07318      4.07318     21.69    0.0006
+Error                  12         2.25370      0.18781                    
+Corrected Total        13         6.32689                                 
+
+Root MSE           0.43337    R-Square            0.6438
+Dependent Mean       1.98775    Adj R-Sq            0.6141
+Coeff Var         21.80194
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   0.75356         0.28922      2.61    0.0230
+alcohol           1   0.15780         0.03388      4.66    0.0006
+

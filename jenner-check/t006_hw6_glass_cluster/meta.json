@@ -1,0 +1,8 @@
+{
+  "bundle": "t006_hw6_glass_cluster",
+  "source_file": "STAT 448: Advanced Data Analysis Using SAS/HW6/Ishita Singh HW6.sas",
+  "source_blob_sha": "see-git",
+  "source_commit": "48f7da34b05a0def0c86061d4e0ad61f36cbc9a3",
+  "tier": "real_data_sample",
+  "notes": "Exercise 1a from HW6 — hierarchical clustering (average linkage) on standardized glass-oxide composition. Original path /home/u64311722/glass-1.data rewritten to ./input/glass-1.data with 30 representative rows from the UCI glass identification dataset."
+}

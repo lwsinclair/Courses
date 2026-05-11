@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_hw3_decathlon_reg",
+  "source_file": "STAT 448: Advanced Data Analysis Using SAS/HW3/Ishita Singh HW3.sas",
+  "source_blob_sha": "see-git",
+  "source_commit": "48f7da34b05a0def0c86061d4e0ad61f36cbc9a3",
+  "tier": "real_data_sample",
+  "notes": "Exercise 3 from HW3 — simple linear regression of 1500m time on sprint times (100m and 400m) for decathlon athletes. Original path /home/u64311722/olympic.dat rewritten to ./input/olympic.dat with 20 representative decathlon athletes."
+}

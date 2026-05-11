@@ -1,0 +1,58 @@
+                                     
+---------------------------  --------
+Number of Observations Read        62
+Number of Observations Used        62
+
+            Response Profile             
+
+Ordered Value  good_wine  Total Frequency
+-------------  ---------  ---------------
+            1  0                       58
+            2  1                        4
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+The LOGISTIC Procedure
+Response Variable: good_wine
+
+Criterion     Value
+---------  --------
+AIC          51.004
+-2 Log L     27.004
+SC           76.530
+
+                  Analysis of Maximum Likelihood Estimates                  
+
+Parameter              Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+--------------------  ---------  --------------  ---------------  ----------
+Intercept              596.2995        698.6109           0.7285      0.3934
+fixed_acidity            0.1627          0.7902           0.0424      0.8369
+volatile_acidity        -0.7403          2.9848           0.0615      0.8041
+citric_acid              1.5011          3.6831           0.1661      0.6836
+residual_sugar           0.0507          0.3426           0.0219      0.8823
+chlorides               -3.0227          7.4416           0.1650      0.6846
+free_sulfur_dioxide      0.1019          0.0657           2.4067      0.1208
+total_sulfur_dioxide    -0.0298          0.0241           1.5307      0.2160
+density               -604.4361        709.8314           0.7251      0.3945
+pH                      -0.4260          5.0200           0.0072      0.9324
+sulphates                1.0601          2.2192           0.2282      0.6329
+alcohol                  0.3808          0.7666           0.2468      0.6193
+
+                           Odds Ratio Estimates                           
+
+Effect                Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+--------------------  --------------  -----------------  -----------------
+fixed_acidity                  1.177                  .                  .
+volatile_acidity               0.477                  .                  .
+citric_acid                    4.487                  .                  .
+residual_sugar                 1.052                  .                  .
+chlorides                      0.049                  .                  .
+free_sulfur_dioxide            1.107                  .                  .
+total_sulfur_dioxide           0.971                  .                  .
+density                        0.000                  .                  .
+pH                             0.653                  .                  .
+sulphates                      2.887                  .                  .
+alcohol                        1.463                  .                  .
+

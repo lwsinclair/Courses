@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_hw1_seeds_univariate",
+  "source_file": "STAT 448: Advanced Data Analysis Using SAS/HW1/Ishita Singh HW1.sas",
+  "source_blob_sha": "see-git",
+  "source_commit": "48f7da34b05a0def0c86061d4e0ad61f36cbc9a3",
+  "tier": "real_data_sample",
+  "notes": "Exercises 1 and 4 from HW1 — descriptive stats and pairwise correlation on the UCI wheat seeds dataset (Kama / Rosa / Canadian). Original path /home/u64311722/seeds_dataset.txt rewritten to ./input/seeds_dataset.txt with 30 representative rows (10 per variety) drawn from the UCI seeds reference data."
+}

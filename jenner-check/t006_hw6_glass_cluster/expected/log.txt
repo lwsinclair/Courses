@@ -1,0 +1,19 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA glassid
+
+NOTE: Reading from fileref ./input/glass-1.data (./input/glass-1.data)
+
+NOTE: Read 30 rows from ./input/glass-1.data.
+NOTE: Wrote glassid (30 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CLUSTER data=glassid method=Average
+
+NOTE: Using native Rust for hierarchical clustering
+NOTE: ODS plot written: cluster_dendrogram.spec.json
+NOTE: PROC CLUSTER ODS Graphics generated.
+NOTE: PROC CLUSTER: 30 observations, 8 variables clustered using Average method

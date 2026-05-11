@@ -1,0 +1,8 @@
+{
+  "bundle": "t007_hw4_wine_logistic",
+  "source_file": "STAT 448: Advanced Data Analysis Using SAS/HW4/Ishita Singh Hw4.sas",
+  "source_blob_sha": "see-git",
+  "source_commit": "48f7da34b05a0def0c86061d4e0ad61f36cbc9a3",
+  "tier": "real_data_sample",
+  "notes": "Exercise 1a from HW4 — logistic regression of good_wine (quality>=7) on physical-chemistry features. Original path /home/u64311722/red_wine.csv rewritten to ./input/red_wine.csv with 60 representative rows from the UCI red wine quality dataset (semicolon-delimited, header included)."
+}

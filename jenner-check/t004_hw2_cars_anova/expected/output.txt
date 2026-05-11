@@ -1,0 +1,68 @@
+
+Dependent Variable: mpg
+
+Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+--------------------------------------------------------------------------------
+originname               2       1628.2605        814.1302      17.13     0.0000
+Error                   57       2708.7229         47.5215          .          .
+Corrected Total         59       4336.9833             NaN          .          .
+
+R-Square: 0.3754  Root MSE: 6.8936  Mean: 26.4833
+
+
+Fisher's Least Significant Difference for mpg
+
+Alpha                            0.05
+Error Degrees of Freedom         57
+Error Mean Square                47.521454
+
+Level of          -----------originname----------
+originname            N         Mean      Std Dev
+
+Europe               18      32.1667       7.3904
+Japan                11      31.3636       4.7597
+US                   31      21.4516       7.1965
+
+Comparisons significant at the 0.05 level are indicated by ***.
+
+Comparison             Difference      Std Err  Significant
+------------------------------------------------------------
+Europe - Japan             0.8030       2.6382             
+Europe - US               10.7151       2.0428          ***
+Japan - US                 9.9120       2.4193          ***
+
+
+
+Dependent Variable: mpg
+
+Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+--------------------------------------------------------------------------------
+originname               2       1628.2605        814.1302      17.13     0.0000
+Error                   57       2708.7229         47.5215          .          .
+Corrected Total         59       4336.9833             NaN          .          .
+
+R-Square: 0.3754  Root MSE: 6.8936  Mean: 26.4833
+
+
+Tukey's Studentized Range (HSD) Test for mpg
+
+Alpha                            0.05
+Error Degrees of Freedom         57
+Error Mean Square                47.521454
+
+Level of          -----------originname----------
+originname            N         Mean      Std Dev
+
+Europe               18      32.1667       7.3904
+Japan                11      31.3636       4.7597
+US                   31      21.4516       7.1965
+
+Comparisons significant at the 0.05 level are indicated by ***.
+
+Comparison             Difference      Std Err  Significant
+------------------------------------------------------------
+Europe - Japan             0.8030       2.6382             
+Europe - US               10.7151       2.0428          ***
+Japan - US                 9.9120       2.4193          ***
+
+
